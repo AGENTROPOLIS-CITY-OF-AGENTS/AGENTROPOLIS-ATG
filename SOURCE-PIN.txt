@@ -1,0 +1,36 @@
+Source pin for vendored AGENTROPOLIS loop baseline (QRAG public widget)
+
+Content pins (VERIFIED, byte-identical across all listed public copies):
+  SHA-256:    df28604ae9462594df48aa6fa05d9a77a3ca02e2f74c29aa3ba264da6e4d7224
+  git blob:   15254b442f33e009f4c78a1c19568e75ea2121b2
+  size:       4380 bytes
+  version:    window.__AGENTROPOLIS_LOOP_BASELINE_VERSION__ = 1.0.0
+
+Recorded public source used for this vendor copy (do not treat as the
+originating DESIGN-SYSTEM / CITYGEN commit):
+  repo:  AGENTROPOLIS-CITY-OF-AGENTS/AGENTROPOLIS-AGENT-MCP
+  ref:   pull/128 head 441540bcdc02592d26617e46462994c5e5d58a4b
+  paths: github-pages/agentropolis-loop-baseline.js
+         agentropolis-loop-baseline.js
+  PR:    https://github.com/AGENTROPOLIS-CITY-OF-AGENTS/AGENTROPOLIS-AGENT-MCP/pull/128
+  raw:   https://raw.githubusercontent.com/AGENTROPOLIS-CITY-OF-AGENTS/AGENTROPOLIS-AGENT-MCP/441540bcdc02592d26617e46462994c5e5d58a4b/github-pages/agentropolis-loop-baseline.js
+
+Byte-identical public Pages copies also observed 2026-12-01 08:24 America/Los_Angeles:
+  https://agentropolis-city-of-agents.github.io/AGENTROPOLIS-CITYGEN/js/loop-baseline.js
+    last-modified: 2026-11-08 06:25:24 UTC = 2026-11-07 10:25:24 PM America/Los_Angeles (PST)
+  https://agentropolis-city-of-agents.github.io/AGENTROPOLIS-AEGIS-ASSURANCE/agentropolis-loop-baseline.js
+    last-modified: 2026-10-14 16:07:26 UTC = 2026-10-14 09:07:26 AM America/Los_Angeles (PDT)
+
+Originating DESIGN-SYSTEM / CITYGEN git commit SHA: UNKNOWN / BLOCKED
+  Unauthenticated API and tarball for
+  AGENTROPOLIS-DESIGN-SYSTEM, CITYGEN, and AGENTROPOLIS-CITYGEN all returned HTTP 404.
+  No credentials were used. Do not backfill a private-repo SHA without an
+  authorized public or owner-approved export.
+
+Pin format matches AGENT-MCP PR #128 tests/loop-baseline-vendor.test.mjs
+(EXPECTED_GIT_BLOB / EXPECTED_SHA256).
+
+Re-verified 2026-12-02 UTC with no credentials: the raw file at the recorded
+SHA, git blob 15254b442f33e009f4c78a1c19568e75ea2121b2, and the AEGIS Pages
+URL were byte-identical to agentropolis-loop-baseline.js (4380 bytes, sha256
+above). DESIGN-SYSTEM Pages /js/loop-baseline.js returned HTTP 404.
