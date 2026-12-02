@@ -23,3 +23,10 @@ jobs:
       - name: Run repository unittest suite
         run: |
           python -m unittest discover -s atralith -p "test_*.py" -v
+
+  loop-baseline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Vendored loop baseline (pin + local HTTP 200)
+        run: python3 scripts/check-loop-baseline.py --root . --page index.html
