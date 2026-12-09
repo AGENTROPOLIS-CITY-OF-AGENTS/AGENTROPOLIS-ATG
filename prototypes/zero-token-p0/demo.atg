@@ -1,0 +1,5 @@
+fact budget = 100
+fact cost = 30
+derive available = sub $budget $cost
+derive eligible = ge $available 50
+when $eligible emit review_candidate

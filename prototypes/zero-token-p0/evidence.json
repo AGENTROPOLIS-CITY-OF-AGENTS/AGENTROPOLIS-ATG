@@ -1,0 +1,125 @@
+{
+  "scope": "core functions executed in authoring JS isolate; wrappers untested",
+  "results": [
+    {
+      "name": "deterministic arithmetic",
+      "pass": true
+    },
+    {
+      "name": "conditional observation",
+      "pass": true
+    },
+    {
+      "name": "no model calls",
+      "pass": true
+    },
+    {
+      "name": "authority none",
+      "pass": true
+    },
+    {
+      "name": "false condition",
+      "pass": true
+    },
+    {
+      "name": "boolean operators",
+      "pass": true
+    },
+    {
+      "name": "equality",
+      "pass": true
+    },
+    {
+      "name": "stable result",
+      "pass": true
+    },
+    {
+      "name": "reject unknown reference",
+      "pass": true
+    },
+    {
+      "name": "reject duplicates",
+      "pass": true
+    },
+    {
+      "name": "reject mismatched type",
+      "pass": true
+    },
+    {
+      "name": "reject integer condition",
+      "pass": true
+    },
+    {
+      "name": "reject authority command",
+      "pass": true
+    },
+    {
+      "name": "reject arbitrary code",
+      "pass": true
+    },
+    {
+      "name": "reject unicode",
+      "pass": true
+    },
+    {
+      "name": "reject bound overflow",
+      "pass": true
+    },
+    {
+      "name": "reject excessive instructions",
+      "pass": true
+    },
+    {
+      "name": "reject excessive source",
+      "pass": true
+    },
+    {
+      "name": "reject duplicate observations",
+      "pass": true
+    },
+    {
+      "name": "reject mixed equality",
+      "pass": true
+    },
+    {
+      "name": "reject negative overflow",
+      "pass": true
+    },
+    {
+      "name": "safe special property",
+      "pass": true
+    },
+    {
+      "name": "reject literal alias",
+      "pass": true
+    },
+    {
+      "name": "reject duplicate derived",
+      "pass": true
+    }
+  ],
+  "demo": {
+    "profile": "atralith.zero-token.candidate.v0",
+    "simulation": true,
+    "authority": "NONE",
+    "model_calls": 0,
+    "llm_tokens": 0,
+    "instructions": 5,
+    "facts": {
+      "budget": 100,
+      "cost": 30,
+      "available": 70,
+      "eligible": true
+    },
+    "observations": [
+      {
+        "kind": "synthetic_observation",
+        "name": "review_candidate",
+        "verification": "UNVERIFIED",
+        "authority": "NONE"
+      }
+    ]
+  },
+  "authority": "NONE",
+  "production": "HOLD"
+}
