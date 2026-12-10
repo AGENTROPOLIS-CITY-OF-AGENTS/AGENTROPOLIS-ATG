@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "source": "https://github.com/AGENTROPOLIS-CITY-OF-AGENTS/AGENTROPOLIS-XENTS-CAPITAL-GRID/tree/d8593c211f26db1897ce95f5ab3b6ae8c0873100/prototypes/avra-omnichain-p1",
+  "centralCap": "1000000000000",
+  "subsidiaryCap": "100000000000",
+  "nativeCount": 31,
+  "externalCount": 1,
+  "authority": "NONE",
+  "production": "HOLD",
+  "externalSpendUsd": 0,
+  "publicTicker": null,
+  "liveExecution": false,
+  "kind": "swap",
+  "sourceAsset": "sim:heritage:avra",
+  "sourceChain": "solana",
+  "destinationAsset": "sim:heritage:qite",
+  "destinationChain": "base",
+  "amount": "1000000",
+  "minimumOutput": "1000000",
+  "rateSource": "SYNTHETIC",
+  "settlement": "NOT_EXECUTED"
+}

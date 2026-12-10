@@ -1,0 +1,5 @@
+# Candidate ATG economic intent profile
+
+Source: https://github.com/AGENTROPOLIS-CITY-OF-AGENTS/AGENTROPOLIS-XENTS-CAPITAL-GRID/tree/d8593c211f26db1897ce95f5ab3b6ae8c0873100/prototypes/avra-omnichain-p1
+
+Draft semantic mapping, not canonical grammar or an executable runtime. Intent types: quote, swap, bridge-start, bridge-finalize, status, reconcile. Canonical asset ID and chain ID are separate; display symbol is never a settlement identifier. Amounts are canonical integer strings with registered decimals, never floating point. Quote terms bind source and destination, minimum output, fees, recipient, expiry, nonce and provider. ATG/ATRALITH expresses intent; PAYRAIL validates and settles under independent authority. Distinguish proposed, simulated, authorized, submitted, finalized, failed, reconciliation-required. Reject unverified ACRS binding, stale proofs, unknown aliases and live flags in simulation. No legacy XENTS alias. No language/compiler changes, execution or deployment.
