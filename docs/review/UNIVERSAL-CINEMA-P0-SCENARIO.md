@@ -1,0 +1,10 @@
+# Universal Cinematic Engine P0 — Scenario review
+
+Status: HOLD / review only. No external execution, installation, account linkage, spending, admission, publishing or deployment is authorized by this document. HERMES coordinates; ATG defines semantics; the applicable authority gateway decides. Provider discovery does not confer permission.
+
+Scenario upstream: https://github.com/scenario-labs/skills/tree/a0dcdb3e8fddec61804d28351c930729b98ea398. Core skills use a hosted MCP endpoint and account; expert DCC/game-engine families can operate installed applications without Scenario MCP for local-only tasks. MIT skill license does not establish model/output/reference-media rights. Pin and audit all dependencies before installing. Upstream evidence is not independent verification.
+
+Sources: [core skill](https://github.com/scenario-labs/skills/blob/a0dcdb3e8fddec61804d28351c930729b98ea398/skills/scenario/SKILL.md), [quality gate](https://github.com/scenario-labs/skills/blob/a0dcdb3e8fddec61804d28351c930729b98ea398/skills/scenario-quality-gate/SKILL.md), [Blender family](https://github.com/scenario-labs/skills/blob/a0dcdb3e8fddec61804d28351c930729b98ea398/skills/dcc/blender/README.md), [license](https://github.com/scenario-labs/skills/blob/a0dcdb3e8fddec61804d28351c930729b98ea398/LICENSE).
+
+## Proposed semantic mapping (non-normative)
+Do not fork the ATG language or change any existing schema. Candidate request fields: capability, scene/shot reference, input asset digests, declared output format, provider/version reference, scope, mandate reference, resource ceiling, policy reference, preview intent. Result evidence: output digests, provenance, cost units and observed cost, tool version, render timing, failure state, independent verification reference. Map to actual canonical profile before implementation; unknown mappings fail closed. Distinguish cost quote, preview, queued job, final result and signed receipt; no provider job or unsigned hash implies authority. Test missing scope, replay, mismatched assets, unknown operations, cost overrun and malformed results.
