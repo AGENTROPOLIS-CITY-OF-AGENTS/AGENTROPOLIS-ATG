@@ -9,11 +9,16 @@ Content pins (VERIFIED, byte-identical across all listed public copies):
 Recorded public source used for this vendor copy (do not treat as the
 originating DESIGN-SYSTEM / CITYGEN commit):
   repo:  AGENTROPOLIS-CITY-OF-AGENTS/AGENTROPOLIS-AGENT-MCP
-  ref:   pull/128 head 441540bcdc02592d26617e46462994c5e5d58a4b
+  ref:   main 4d7f5e1047a02fd8becf6049db3499a1561430be
+         merge of pull/128, merged 2026-12-12T16:44:54Z
   paths: github-pages/agentropolis-loop-baseline.js
          agentropolis-loop-baseline.js
   PR:    https://github.com/AGENTROPOLIS-CITY-OF-AGENTS/AGENTROPOLIS-AGENT-MCP/pull/128
-  raw:   https://raw.githubusercontent.com/AGENTROPOLIS-CITY-OF-AGENTS/AGENTROPOLIS-AGENT-MCP/441540bcdc02592d26617e46462994c5e5d58a4b/github-pages/agentropolis-loop-baseline.js
+  raw:   https://raw.githubusercontent.com/AGENTROPOLIS-CITY-OF-AGENTS/AGENTROPOLIS-AGENT-MCP/4d7f5e1047a02fd8becf6049db3499a1561430be/github-pages/agentropolis-loop-baseline.js
+
+PR #128 head 441540bcdc02592d26617e46462994c5e5d58a4b was the pin before that
+pull request merged. The file bytes did not change. This pin now records the
+merged main commit above.
 
 Byte-identical public Pages copies also observed 2026-12-01 08:24 America/Los_Angeles:
   https://agentropolis-city-of-agents.github.io/AGENTROPOLIS-CITYGEN/js/loop-baseline.js
@@ -30,7 +35,19 @@ Originating DESIGN-SYSTEM / CITYGEN git commit SHA: UNKNOWN / BLOCKED
 Pin format matches AGENT-MCP PR #128 tests/loop-baseline-vendor.test.mjs
 (EXPECTED_GIT_BLOB / EXPECTED_SHA256).
 
-Re-verified 2026-12-02 UTC with no credentials: the raw file at the recorded
-SHA, git blob 15254b442f33e009f4c78a1c19568e75ea2121b2, and the AEGIS Pages
-URL were byte-identical to agentropolis-loop-baseline.js (4380 bytes, sha256
-above). DESIGN-SYSTEM Pages /js/loop-baseline.js returned HTTP 404.
+Re-verified 2026-12-15 UTC with no credentials: the raw file at main
+4d7f5e1047a02fd8becf6049db3499a1561430be (github-pages path and repo-root
+path) was byte-identical to agentropolis-loop-baseline.js (4380 bytes,
+sha256 and git blob above).
+
+License:
+  The vendored file has no declared license header (no copyright line, SPDX
+  identifier, or license comment). License status of this copy: UNKNOWN,
+  pending owner confirmation.
+
+  AGENT-MCP repo license as found at 4d7f5e1047a02fd8becf6049db3499a1561430be:
+    GitHub license API returned HTTP 404 (no detected license).
+    The tree has no LICENSE, COPYING, or other license file (255 paths).
+    package.json has no license field.
+    NOTICE.md says "Source code follows the repository license unless another
+    file says otherwise" and does not name a license.
